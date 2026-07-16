@@ -1,0 +1,132 @@
+/* Dark Mode - Red & White Theme */
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #f3f4f6;
+}
+
+body.dark-mode .auth-container {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d0a0a 100%);
+}
+
+body.dark-mode .auth-card {
+  background: #2d2d2d;
+  border-color: #4a1a1a;
+}
+
+body.dark-mode .auth-header {
+  background: linear-gradient(135deg, #b91c1c 0%, #7f1d1d 100%);
+}
+
+body.dark-mode .auth-body h2 {
+  color: #f3f4f6;
+}
+
+body.dark-mode .form-control {
+  background-color: #1a1a1a;
+  border-color: #4a1a1a;
+  color: #f3f4f6;
+}
+
+body.dark-mode .form-control:focus {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.2);
+}
+
+body.dark-mode .auth-footer {
+  border-top-color: #4a1a1a;
+}
+
+body.dark-mode .sidebar {
+  background: linear-gradient(135deg, #7f1d1d 0%, #4a1515 100%);
+}
+
+body.dark-mode .main-header {
+  background: #2d2d2d;
+  border-color: #4a1a1a;
+}
+
+body.dark-mode .status-card {
+  background: #2d2d2d;
+  border-left-color: #dc2626;
+}
+
+body.dark-mode .status-info h4 {
+  color: #9ca3af;
+}
+
+body.dark-mode .status-text {
+  color: #f3f4f6;
+}
+
+body.dark-mode .quick-actions,
+body.dark-mode .recent-activity {
+  background: #2d2d2d;
+  border-color: #4a1a1a;
+}
+
+body.dark-mode .quick-actions h3,
+body.dark-mode .recent-activity h3 {
+  color: #f3f4f6;
+}
+
+body.dark-mode .activity-item {
+  border-bottom-color: #4a1a1a;
+}
+
+body.dark-mode .activity-time {
+  color: #9ca3af;
+}
+
+body.dark-mode .user-greeting {
+  color: #9ca3af;
+}
+
+body.dark-mode .status-icon {
+  background: rgba(220, 38, 38, 0.2);
+  color: #dc2626;
+}
+
+body.dark-mode .alert-danger {
+  background: #4a1515;
+  color: #fca5a5;
+  border-color: #7f1d1d;
+}
+
+body.dark-mode .alert-success {
+  background: #0d2d0d;
+  color: #86efac;
+  border-color: #1a4a1a;
+}
+
+body.dark-mode .btn-secondary {
+  background: #4a4a4a;
+  color: #f3f4f6;
+}
+
+body.dark-mode .btn-secondary:hover {
+  background: #5a5a5a;
+}
+
+body.dark-mode .form-group label {
+  color: #e5e7eb;
+}
+
+body.dark-mode .checkbox-label {
+  color: #9ca3af;
+}
+
+body.dark-mode .forgot-link {
+  color: #dc2626;
+}
+
+body.dark-mode .auth-footer a {
+  color: #dc2626;
+}
+
+body.dark-mode .auth-role-links {
+  color: #9ca3af;
+}
+
+body.dark-mode .form-options {
+  color: #9ca3af;
+}
