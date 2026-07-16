@@ -597,6 +597,10 @@ body {
   flex-wrap: wrap;
 }
 
+.eye-icon {
+  cursor: pointer;
+}
+
 .recent-activity {
   background: white;
   padding: 24px;
