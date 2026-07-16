@@ -7,8 +7,8 @@ session_start();
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>InternTrack - Intern Management System</title>
-    <link rel="stylesheet" href="/assets/css/style.css">
-    <link rel="stylesheet" href="/assets/css/dark-mode.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/dark-mode.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
         /* Landing Page - Red & White Theme */
@@ -606,7 +606,7 @@ session_start();
                 </p>
                 
                 <div class="landing-buttons">
-                    <a href="/register.php" class="btn btn-primary-landing">
+                    <a href="./views/auth/register.php" class="btn btn-primary-landing">
                         🚀 Get Started
                     </a>
                     <a href="#features" class="btn btn-outline-landing">
@@ -754,8 +754,8 @@ session_start();
         <h2>Ready to Get Started?</h2>
         <p>Join thousands of organizations already using InternTrack to streamline their internship programs.</p>
         <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-            <a href="/register.php" class="btn-white">🚀 Sign Up Now</a>
-            <a href="/login.php" class="btn-outline-white">🔑 Login</a>
+            <a href="./views/auth/register.php" class="btn-white">🚀 Sign Up Now</a>
+            <a href="./views/auth/login.php" class="btn-outline-white">🔑 Login</a>
         </div>
     </section>
 
@@ -770,15 +770,15 @@ session_start();
                 <h4>Quick Links</h4>
                 <ul style="list-style: none; padding: 0;">
                     <li style="margin-bottom: 8px;"><a href="#features">Features</a></li>
-                    <li style="margin-bottom: 8px;"><a href="/register.php">Register</a></li>
-                    <li style="margin-bottom: 8px;"><a href="/login.php">Login</a></li>
+                    <li style="margin-bottom: 8px;"><a href="./views/auth/register.php">Register</a></li>
+                    <li style="margin-bottom: 8px;"><a href="./views/auth/login.php">Login</a></li>
                 </ul>
             </div>
             <div>
                 <h4>Contact</h4>
                 <ul style="list-style: none; padding: 0;">
                     <li style="margin-bottom: 8px;">📧 support@interntrack.com</li>
-                    <li style="margin-bottom: 8px;">📞 +1 (555) 123-4567</li>
+                    <li style="margin-bottom: 8px;">📞 +237 640 01 67 47</li>
                 </ul>
             </div>
             <div>

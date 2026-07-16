@@ -4,7 +4,7 @@ require_once './models/Intern.php';
 require_once './models/User.php';
 require_once './models/TimeLog.php';
 require_once './models/LeaveRequest.php';
-require_once './models/Goal.php'; 
+require_once './models/Goal.php';
 require_once './includes/validation.php';
 require_once './includes/functions.php';
 
@@ -14,7 +14,7 @@ class SupervisorController {
     private $user;
     private $timeLog;
     private $leaveRequest;
-    private $goal;  // Add this property
+    private $goal;
     private $db;
     
     public function __construct() {
@@ -27,7 +27,7 @@ class SupervisorController {
         $this->user = new User();
         $this->timeLog = new TimeLog();
         $this->leaveRequest = new LeaveRequest();
-        $this->goal = new Goal();  // Initialize Goal model
+        $this->goal = new Goal();
     }
     
     public function interns() {
@@ -35,6 +35,8 @@ class SupervisorController {
         requireRole('supervisor');
         
         $supervisorId = $_SESSION['role_id'];
+        
+        // Get assigned interns
         $interns = $this->supervisor->getAssignedInterns($supervisorId);
         
         // Get today's status for each intern
@@ -56,6 +58,11 @@ class SupervisorController {
         $date = $_GET['date'] ?? date('Y-m-d');
         $internId = $_GET['intern_id'] ?? null;
         
+        // Get all interns for dropdown
+        $interns = $this->supervisor->getAssignedInterns($supervisorId);
+        
+        // Get time logs
+        $logs = [];
         if ($internId) {
             // Get specific intern's logs
             $logs = $this->timeLog->getTimeLogs($internId, $date, $date);
@@ -65,9 +72,7 @@ class SupervisorController {
             $logs = $this->timeLog->getInternsTimeLogs($supervisorId, $date);
         }
         
-        // Get all interns for dropdown
-        $interns = $this->supervisor->getAssignedInterns($supervisorId);
-        
+        // Pass variables to the view
         require_once 'views/supervisor/timelogs.php';
     }
     
@@ -77,6 +82,7 @@ class SupervisorController {
         
         $supervisorId = $_SESSION['role_id'];
         
+        // Handle POST request for reviewing leave
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $action = $_POST['action'] ?? '';
             $requestId = $_POST['request_id'] ?? '';
@@ -101,8 +107,10 @@ class SupervisorController {
             exit();
         }
         
-        // Get pending and all requests
+        // Get pending requests
         $pendingRequests = $this->leaveRequest->getPendingRequests($supervisorId);
+        
+        // Get all requests
         $allRequests = $this->leaveRequest->getRequestsForSupervisor($supervisorId);
         
         require_once 'views/supervisor/approvals.php';

@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chat - InternTrack</title>
-    <link rel="stylesheet" href="/assets/css/style.css">
-    <link rel="stylesheet" href="/assets/css/dark-mode.css">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../../assets/css/dark-mode.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         .chat-container {
@@ -88,22 +88,25 @@
                 <h2>InternTrack</h2>
             </div>
             <nav class="sidebar-nav">
-                <a href="/dashboard/supervisor-dashboard.php" class="nav-item">
+                <a href="../dashboard/supervisor-dashboard.php" class="nav-item">
                     <span class="nav-icon">📊</span> Dashboard
                 </a>
-                <a href="/supervisor/interns.php" class="nav-item">
+                <a href="./interns.php" class="nav-item">
                     <span class="nav-icon">👥</span> My Interns
                 </a>
-                <a href="/supervisor/timelogs.php" class="nav-item">
+                <a href="./timelogs.php" class="nav-item">
                     <span class="nav-icon">⏱️</span> Time Logs
                 </a>
-                <a href="/supervisor/approvals.php" class="nav-item">
+                <a href="./approvals.php" class="nav-item">
                     <span class="nav-icon">✅</span> Approvals
                 </a>
-                <a href="/supervisor/chat.php" class="nav-item active">
+                <a href="./goals.php" class="nav-item">
+                    <span class="nav-icon">🎯</span> Goals
+                </a>
+                <a href="./chat.php" class="nav-item active">
                     <span class="nav-icon">💬</span> Chat
                 </a>
-                <a href="/api/auth.php?action=logout" class="nav-item logout">
+                <a href="../../api/auth.php?action=logout" class="nav-item logout">
                     <span class="nav-icon">🚪</span> Logout
                 </a>
             </nav>
@@ -156,7 +159,7 @@
         </main>
     </div>
 
-    <script src="/assets/js/chat.js"></script>
+    <script src="../../assets/js/chat.js"></script>
     <script>
         function toggleSidebar() { document.querySelector('.sidebar').classList.toggle('active'); }
         function toggleTheme() { document.body.classList.toggle('dark-mode'); }

@@ -10,8 +10,8 @@ $selectedInternId = $selectedInternId ?? null;
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Goal Management - InternTrack</title>
-    <link rel="stylesheet" href="/assets/css/style.css">
-    <link rel="stylesheet" href="/assets/css/dark-mode.css">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="stylesheet" href="../../assets/css/dark-mode.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         .goal-card {
@@ -123,25 +123,25 @@ $selectedInternId = $selectedInternId ?? null;
                 <h2>InternTrack</h2>
             </div>
             <nav class="sidebar-nav">
-                <a href="/dashboard/supervisor-dashboard.php" class="nav-item">
+                <a href="../dashboard/supervisor-dashboard.php" class="nav-item">
                     <span class="nav-icon">📊</span> Dashboard
                 </a>
-                <a href="/supervisor/interns.php" class="nav-item">
+                <a href="./interns.php" class="nav-item">
                     <span class="nav-icon">👥</span> My Interns
                 </a>
-                <a href="/supervisor/timelogs.php" class="nav-item">
+                <a href="./timelogs.php" class="nav-item">
                     <span class="nav-icon">⏱️</span> Time Logs
                 </a>
-                <a href="/supervisor/approvals.php" class="nav-item">
+                <a href="./approvals.php" class="nav-item">
                     <span class="nav-icon">✅</span> Approvals
                 </a>
-                <a href="/supervisor/goals.php" class="nav-item active">
+                <a href="./goals.php" class="nav-item active">
                     <span class="nav-icon">🎯</span> Goals
                 </a>
-                <a href="/supervisor/chat.php" class="nav-item">
+                <a href="./chat.php" class="nav-item">
                     <span class="nav-icon">💬</span> Chat
                 </a>
-                <a href="/api/auth.php?action=logout" class="nav-item logout">
+                <a href="../../api/auth.php?action=logout" class="nav-item logout">
                     <span class="nav-icon">🚪</span> Logout
                 </a>
             </nav>
@@ -173,7 +173,7 @@ $selectedInternId = $selectedInternId ?? null;
                 <h4 style="margin-bottom: 12px;">Select Intern</h4>
                 <div class="intern-tabs">
                     <?php foreach ($interns as $intern): ?>
-                        <a href="/supervisor/goals.php?intern_id=<?= $intern['id'] ?>" 
+                        <a href="./goals.php?intern_id=<?= $intern['id'] ?>" 
                            class="intern-tab <?= ($selectedInternId == $intern['id']) ? 'active' : '' ?>">
                             <?= htmlspecialchars($intern['full_name']) ?>
                         </a>
@@ -297,7 +297,7 @@ $selectedInternId = $selectedInternId ?? null;
     <div id="addGoalModal" style="display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.5); z-index: 2000; display: none; align-items: center; justify-content: center;">
         <div style="background: white; padding: 30px; border-radius: 12px; max-width: 500px; width: 90%; max-height: 90vh; overflow-y: auto;">
             <h3 style="margin-bottom: 16px;">Create New Goal</h3>
-            <form action="/supervisor/goals.php?action=create" method="POST">
+            <form action="./goals.php?action=create" method="POST">
                 <input type="hidden" name="intern_id" value="<?= $selectedInternId ?>">
                 <div class="form-group">
                     <label for="title">Goal Title *</label>
@@ -364,7 +364,7 @@ $selectedInternId = $selectedInternId ?? null;
             if (confirm('Are you sure you want to mark this goal as ' + status.replace('_', ' ') + '?')) {
                 const form = document.createElement('form');
                 form.method = 'POST';
-                form.action = '/supervisor/goals.php?action=update-status';
+                form.action = './goals.php?action=update-status';
                 
                 const goalInput = document.createElement('input');
                 goalInput.type = 'hidden';
